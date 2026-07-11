@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    body {
+        background-color: rgb(22, 22, 53);
+        color: white;
+    }
+
+    div {
+        background-color: rgba(2, 2, 22, 0.89);
+        width: 400px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    label {
+        color: rgb(137, 185, 207);
+
+    }
+
+    span {
+        color: red;
+    }
+
+    input {
+        width: 100%;
+        padding: 5px;
+        border-radius: 8px;
+        background-color: transparent;
+        border: 1px solid grey;
+        color: white;
+    }
+
+    input::placeholder {
+        color: whitesmoke;
+    }
+
+    input:hover {
+        border: 2px solid blue;
+    }
+
+    .ew {
+        width: 10px;
+    }
+
+    select {
+        width: 100%;
+        padding: 5px;
+        border-radius: 5px;
+        background-color: transparent;
+    }
+
+    select {
+        color: gray;
+    }
+
+    button {
+        width: 100%;
+        padding: 9px;
+        border-radius: 8px;
+        background-color: blue;
+    }
+
+    .a {
+        color: grey;
+        text-align: center;
+
+    }
+
+    .a a {
+        text-decoration: none;
+        color: gray;
+    }
+    .gh{
+        width: 40%;
+        
+    }
+     .rt{
+        width: 13%;
+        margin-inline: 60%;
+        position: absolute;
+        left: -9%;
+        top:8%;
+    }
+    .ft{
+        position: absolute;
+        left:51%;
+        bottom: 92%;
+
+    }
+
+</style>
+</head>
+
+<body>
+    <div>
+        <form action="">
+            <label for="" class="op">First name <span>*</span></label><br>
+            <input type="text" placeholder="John" class="gh" required>
+            <label for=""  class="ft">Last name <span>*</span></label><br><br>
+            <input type="text" placeholder="Doe" class="rt" required><br><br>
+            <label for="">Email address <span>*</span></label><br>
+            <input type="text" placeholder="you@example.com" required><br><br>
+            <label for="password">Password <span>*</span></label><br>
+            <input type="password" placeholder="Min.8 characters" required><br><br>
+            <label for="">Confirm password <span>*</span></label><br>
+            <input type="password" placeholder="repeat password"required><br><br>
+            <label for="">Country <span>*</span></label><br>
+            <select name="" required>
+                <option value="1" class="o">NIGERIA</option>
+                <option value="2">CHINA</option>
+                <option value="3">AMERICAN</option>
+                <option value="4">U.K</option>
+                <option value="5">INDIAN</option>
+                <option value="6">GHANA</option>
+                <option value="7">BRAZIL</option>
+                <option value="8">IRAN</option>
+                <option value="9">ENGLAND</option>
+
+            </select><br>
+            <input type="checkbox" class="ew" required>
+            <label>i agree to the terms of service and privacy policy</label>
+            <button>Register as individual</button>
+            <p class="a">Already have an account?<a href="index.html">sign in</a></p>
+            
+        </form>
+    </div>
+</body>
+
+</html>
